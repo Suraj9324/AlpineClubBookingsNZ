@@ -22,7 +22,7 @@ minimumReleaseAge: 10080
 # it here.
 catalog:
   nodemailer: ^10.5.0
-  sharp: ^0.35.5
+  sharp: ^0.35.6
 
 # The former npm `overrides` block, translated one entry for one entry, less
 # `sharp`, retired in #3673 (see the last point below), and `deepmerge-ts`,
